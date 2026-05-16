@@ -1,0 +1,11 @@
+[client]
+# "minimal" removes the whole top-right menu — no Settings, no theme picker,
+# no Rerun. Local home app, no dev exposure.
+toolbarMode = "minimal"
+
+[theme]
+# Force light theme so the user can't end up on the dark variant via OS pref.
+base = "light"
+
+[browser]
+gatherUsageStats = false

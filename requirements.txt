@@ -1,0 +1,4 @@
+streamlit>=1.56,<2
+anthropic>=0.79,<1
+curl_cffi>=0.15,<1
+openpyxl>=3.1,<4
